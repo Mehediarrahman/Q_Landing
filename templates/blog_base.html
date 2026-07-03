@@ -1,0 +1,53 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="{% static 'favicons/favicon.ico' %}" type="image/x-icon">
+    <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+    {% block blog_seo %}{% endblock %}
+    {% block blog_styles %}
+    <link rel="stylesheet" href="{% static 'css/blog-index.css' %}">
+    <link rel="stylesheet" href="{% static 'css/blog-wordpress.css' %}">
+    {% endblock %}
+    {% block blog_extra_head %}{% endblock %}
+</head>
+<body class="bg-primary text-white">
+    {% block blog_header %}{% include 'includes/blog_header.html' %}{% endblock %}
+    {% block blog_mobile_menu %}
+    <div id="mobileMenu" class="hidden fixed top-[47px] md:top-[56px] pb-[22px] pt-[21px] left-0 w-full h-[calc(100%-47px)] md:h-[calc(100%-56px)] bg-primary z-10">
+        <div class="container px-3 md:px-5 flex flex-col justify-between items-center">
+            <ul class="grid gap-6 grid-cols-1 auto-cols-max text-center text-small font-bold">
+                <li><a href="https://qxbroker.com/en/sign-up/fast/" class="p-3 block transition duration-300 ease-in-out">Demo account</a></li>
+                <li><a href="{% url 'about' %}" class="p-3 block transition duration-300 ease-in-out">About us</a></li>
+                <li><a href="{% url 'faq' %}" class="p-3 block transition duration-300 ease-in-out">FAQ</a></li>
+                <li><a href="{% url 'blog_home' %}" class="p-3 block transition duration-300 ease-in-out">Blog</a></li>
+            </ul>
+            <div class="flex justify-between w-full relative">
+                <div class="flex items-center">
+                    <a href="https://broker-qx.pro/sign-up/?lid=710701" class="mr-3 rtl:mr-0 rtl:ml-3 btn btn-grey" target="_blank">Log in</a>
+                    <a href="https://broker-qx.pro/sign-up/?lid=710701" class="btn btn-green" target="_blank">Sign up</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    {% endblock %}
+    
+    <section id="category">
+        <div class="container gap-x-9 grid grid-cols-1 md:grid-cols-[200px_1fr]">
+            {% block blog_sidebar %}{% include 'includes/blog_sidebar.html' %}{% endblock %}
+            <div class="overflow-hidden">
+                {% block blog_breadcrumbs %}{% include 'includes/blog_breadcrumbs.html' %}{% endblock %}
+                {% block blog_content %}{% endblock %}
+                {% block blog_pagination %}{% include 'includes/blog_pagination.html' %}{% endblock %}
+            </div>
+        </div>
+    </section>
+    
+    {% block blog_footer %}{% include 'includes/blog_footer.html' %}{% endblock %}
+    {% block blog_scripts %}
+    <script src="{% static 'js/simple-likes-public.js' %}"></script>
+    {% endblock %}
+</body>
+</html>

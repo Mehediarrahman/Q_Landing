@@ -1,0 +1,16 @@
+*.pyc
+__pycache__/
+*.pyo
+.env
+db.sqlite3
+media/
+staticfiles/
+*.egg-info/
+dist/
+build/
+.idea/
+.vscode/
+*.suo
+*.sln
+*.log
+local_settings.py

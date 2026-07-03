@@ -1,0 +1,73 @@
+{% load static %}
+<div id="offline-overlay" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(28, 31, 45, 0.90); z-index: 9999; backdrop-filter: blur(5px);">
+    <div style="display: flex; align-items: center; justify-content: center; min-height: 100vh; text-align: center; padding: 20px;">
+        <div style="display: flex; flex-direction: column; gap: 20px; max-width: 400px; align-items: center;">
+            <img src="{% static 'img/no-connection.png' %}" alt="No connection" style="width: 64px; height: 64px;" />
+            <h1 style="color: #fff; font-size: 24px; font-weight: 700; line-height: 30px; margin: 0;">No connection</h1>
+            <p style="color: rgba(255, 255, 255, 0.8); font-size: 16px; font-weight: 400; line-height: 20px; margin: 0;">
+                <span id="offline-message">Attempting to reconnect in <span id="offline-countdown">5</span> seconds...</span>
+            </p>
+            <button id="offline-retry-btn" style="background: transparent; border: none; cursor: pointer; color: #026fd3; font-family: 'Roboto'; font-size: 14px; font-weight: 700; line-height: 18px; padding: 8px 16px; transition: opacity 0.2s;">
+                Retry now            </button>
+        </div>
+    </div>
+</div>
+
+<script>
+(function() {
+    const overlay = document.getElementById('offline-overlay');
+    const countdownElement = document.getElementById('offline-countdown');
+    const retryBtn = document.getElementById('offline-retry-btn');
+    
+    let retryDelay = 5;
+    let countdown = retryDelay;
+    let timer = null;
+
+    function hideOffline() {
+        overlay.style.display = 'none';
+        document.body.style.overflow = '';
+        if (timer) {
+            clearInterval(timer);
+            timer = null;
+        }
+        retryDelay = 5;
+    }
+
+    function showOffline() {
+        overlay.style.display = 'block';
+        document.body.style.overflow = 'hidden';
+        countdown = retryDelay;
+        countdownElement.textContent = countdown;
+        
+        if (timer) clearInterval(timer);
+        
+        timer = setInterval(() => {
+            countdown--;
+            countdownElement.textContent = countdown;
+
+            if (countdown <= 0) {
+                if (navigator.onLine) {
+                    hideOffline();
+                } else {
+                    retryDelay = Math.min(retryDelay + 5, 30);
+                    countdown = retryDelay;
+                }
+            }
+        }, 1000);
+    }
+
+    function checkConnection() {
+        if (navigator.onLine) {
+            hideOffline();
+        }
+    }
+
+    window.addEventListener('offline', showOffline);
+    window.addEventListener('online', checkConnection);
+    retryBtn.addEventListener('click', checkConnection);
+
+    if (!navigator.onLine) {
+        showOffline();
+    }
+})();
+</script>

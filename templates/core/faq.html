@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block body_class %}{% endblock %}
+
+{% block content %}
+<!-- prettier-ignore -->
+<div class="questions">
+    <h1 class="questions-title" dir="auto">FAQ</h1>
+
+    <div class="questions-help" dir="auto">Here you will find answers to frequently asked questions from traders.</div>
+
+    {% for category in faq_categories %}
+    <div class="questions__container" id="{% if category.slug %}{{ category.slug }}{% endif %}" dir="auto">
+        <h2 class="questions-subtitle">
+            {{ category.icon_svg|safe }}
+            {{ category.name }}    </h2>
+
+        <div>
+            {% for faq in category.faqs.all %}
+            <div>
+                <input class="questions__accordion-checkbox" type="checkbox" id="faq-{{ faq.id }}"></input>
+                <div class="questions__accordion-block">
+                    <label for="faq-{{ faq.id }}" class="questions__accordion-label">
+                        {{ faq.question }}
+                        <svg class="questions__accordion__plus" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M6.46154 0H9.53846V6.46154H16V9.53846H9.53846V16H6.46154V9.53846H0V6.46154H6.46154V0Z" fill="#026FD3"/>
+                        </svg>
+                        <svg class="questions__accordion__minus" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M16 6.46143V9.53835H0V6.46143H16Z" fill="#026FD3"/>
+                        </svg>
+                    </label>
+                    <div class="questions__accordion-text">
+                        {{ faq.answer|safe }}
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

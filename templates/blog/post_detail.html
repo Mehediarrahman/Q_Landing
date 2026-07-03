@@ -1,0 +1,45 @@
+{% extends 'blog_base.html' %}
+{% load static %}
+
+{% block blog_seo %}
+<title>{{ post.title }} - Quotex Blog</title>
+<meta name="description" content="{{ post.excerpt|default:post.title }}">
+{% endblock %}
+
+{% block blog_content %}
+<article class="px-3 md:px-0">
+  <div class="max-w-4xl mx-auto">
+    <h1 class="font-bold text-[24px] leading-[30px] lg:text-[34px] lg:leading-[42px] mb-6">{{ post.title }}</h1>
+    
+    <div class="flex flex-wrap gap-4 items-center mb-6 text-small text-grey">
+      {% if post.category %}
+      <a href="{% url 'blog_category' post.category.slug %}" class="font-bold text-grey-light hover:text-white">{{ post.category.name }}</a>
+      <span class="rounded-full w-[2px] h-[2px] bg-grey"></span>
+      {% endif %}
+      <span>{{ post.published_at|date:"M d, Y" }}</span>
+      {% if post.author %}
+      <span class="rounded-full w-[2px] h-[2px] bg-grey"></span>
+      <span>{{ post.author.name }}</span>
+      {% endif %}
+      <span class="rounded-full w-[2px] h-[2px] bg-grey"></span>
+      <span>{{ post.reading_time }} min read</span>
+    </div>
+
+    {% if post.featured_image %}
+    <img src="{{ post.featured_image.url }}" alt="{{ post.featured_image_alt|default:post.title }}" class="w-full rounded-[16px] mb-8 object-cover max-h-[436px]">
+    {% endif %}
+
+    <div class="prose prose-invert max-w-none">
+      {{ post.content|safe }}
+    </div>
+
+    {% if post.tags.all %}
+    <div class="flex flex-wrap gap-2 mt-8">
+      {% for tag in post.tags.all %}
+      <a href="{% url 'blog_tag' tag.slug %}" class="px-3 py-1 rounded bg-secondary text-small text-grey-light hover:text-white">#{{ tag.name }}</a>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </div>
+</article>
+{% endblock %}

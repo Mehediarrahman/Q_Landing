@@ -1,0 +1,28 @@
+{% load static %}
+{% if seo %}
+<meta name="description" content="{{ seo.description }}">
+<link rel="canonical" href="{{ seo.canonical }}" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="{{ seo.title }}" />
+<meta property="og:description" content="{{ seo.description }}" />
+<meta property="og:url" content="{{ seo.canonical }}" />
+<meta property="og:image" content="{% if seo.og_image %}{{ seo.og_image }}{% else %}{% static 'profile/images/seo.png' %}{% endif %}" />
+<meta property="product:plural_title" content="Quotex" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="{{ seo.title }}" />
+<meta name="twitter:description" content="{{ seo.description }}" />
+<meta name="twitter:image" content="{% if seo.og_image %}{{ seo.og_image }}{% else %}{% static 'profile/images/seo.png' %}{% endif %}" />
+{% else %}
+<meta name="description" content="{{ site_settings.site_description|default:'Quotex is the official website of the smart investment trading platform. Sign up and get 10 000 USD demo account for training. Join!' }}">
+<link rel="canonical" href="{{ site_settings.site_url|default:request.build_absolute_uri }}" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="{{ site_settings.site_name|default:'Quotex trading platform | QxBroker official site' }}" />
+<meta property="og:description" content="{{ site_settings.site_description|default:'Quotex is the official website of the smart investment trading platform. Sign up and get 10 000 USD demo account for training. Join!' }}" />
+<meta property="og:url" content="{{ site_settings.site_url|default:request.build_absolute_uri }}" />
+<meta property="og:image" content="{% static 'profile/images/seo.png' %}" />
+<meta property="product:plural_title" content="Quotex" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="{{ site_settings.site_name|default:'Quotex trading platform | QxBroker official site' }}" />
+<meta name="twitter:description" content="{{ site_settings.site_description|default:'Quotex is the official website of the smart investment trading platform. Sign up and get 10 000 USD demo account for training. Join!' }}" />
+<meta name="twitter:image" content="{% static 'profile/images/seo.png' %}" />
+{% endif %}

@@ -1,0 +1,231 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block body_class %}page-index{% endblock %}
+
+{% block hero %}
+<div class="main__platform-content">
+    <div class="main__platform-video__intro">
+        <div class="main__platform-video">
+            <video class="main__platform-video__media" src="{% static 'img/main_bg.mp4' %}" autoplay playsinline muted loop></video>
+        </div>
+    </div>
+
+   
+    <div class="main__platform">
+        <div class="main__platform-content">
+            <div class="main__platform-title" style="font-family: Roboto;">Innovative platform for smart investments</div>
+            <div class="main__platform-subtitle">Sign up and get 10,000 USD to your demo account to learn how to trade.</div>
+
+            <div class="main__platform-buttons">
+                <a class="main__platform-button" href="#">Create a free account</a>
+                <div class="main__platform-help">* The minimum deposit amount to start real trading is 10 USD</div>
+            </div>
+        </div>
+
+    </div>
+</div>
+<div class="main__platform-interface">
+    <img class="main__platform-interface-decktop" src="{% static 'img/main-platform.png' %}" alt="main-platform" srcset="{% static 'img/main-platform@2x.png' %} 2x, {% static 'img/main-platform@3x.png' %} 3x" />
+    <img class="main__platform-interface-mobile" src="{% static 'img/main-platform-mobile.png' %}" alt="main-platform-mobile" srcset="{% static 'img/main-platform-mobile@2x.png' %} 2x, {% static 'img/main-platform-mobile@3x.png' %} 3x" />
+    <video src="{% static 'img/platform-demo.webm' %}" autoplay muted loop></video>
+</div>
+{% endblock %}
+
+{% block content %}
+<div class="main__features">
+    <div class="main__features-title">Features of the platform</div>
+    <div class="main__features-subtitle">We regularly improve our platform to make your trading comfortable and safe.</div>
+
+    <div class="main__features-items">
+        {% for feature in features %}
+        <div class="main__features-item">
+            <i class="icon {{ feature.icon_class }}"></i>
+
+            <div class="main__features-item__title">{{ feature.title }}</div>
+            <div>{{ feature.description }}</div>
+
+            <a href="{{ feature.link_url }}">
+                {{ feature.link_text }}                <svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M8.61073 2.87197L8.17387 3.29219C8.03653 3.42413 7.96054 3.6005 7.96054 3.78824C7.96054 3.97618 8.03653 4.16851 8.17387 4.30045L10.9808 7.01733L2.06298 7.01733C1.66081 7.01733 1.33333 7.29978 1.33333 7.68662L1.33333 8.28123C1.33333 8.66797 1.66081 9.02186 2.06298 9.02186H11.0126L8.17387 11.7333C8.03653 11.8655 7.96054 12.0317 7.96054 12.2197C7.96054 12.4074 8.03653 12.5789 8.17387 12.7109L8.61073 13.1288C8.89506 13.4023 9.35761 13.4012 9.64195 13.1277L14.4538 8.49744C14.5908 8.36561 14.6667 8.18872 14.6667 7.99941V7.99743C14.6667 7.80959 14.5908 7.63312 14.4538 7.50128L9.64206 2.87197C9.35783 2.59829 8.89506 2.59829 8.61073 2.87197Z" />
+                </svg>
+            </a>
+        </div>
+        {% endfor %}
+    </div>
+
+    <div class="main__features-demo">
+        <div class="main__features-demo__block">
+        <img src="{% static 'img/demo.png' %}" alt="demo" srcset="{% static 'img/demo@2x.png' %} 2x, {% static 'img/demo@3x.png' %} 3x" />
+            <div>
+                <p>Trade on demo – no registration is required!</p>
+                <p>Or register a personal account to access additional features.</p>
+            </div>
+        </div>
+
+        <div class="main__features-demo__buttons">
+            <a href="https://market-qx.trade/en/demo-trade/" class="main__features-demo__button-demo">
+                Try demo            </a>
+            <a href="#" class="main__features-demo__button-register">
+                Register an account            </a>
+        </div>
+    </div>
+</div>
+
+<div class="main__capital-container">
+    <div class="main__capital">
+        <div>
+            <div class="main__capital-title">Grow your capital by making the right trading predictions</div>
+            <div class="main__capital-subtitle">Will the price go up or down? Predict the price movement of a trading asset and place a trade.</div>
+
+            <div class="main__capital-buttons">
+                <a href="#" class="main__capital-button">Try it for free</a>
+
+                <div class="main__capital-demo">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
+                      <path d="M8.97081 1.44455C9.27637 1.11452 9.27637 0.590956 8.97081 0.260926C8.64403 -0.0920145 8.10001 -0.0850199 7.79051 0.270467L3.02916 5.41299C2.88019 5.57389 2.79998 5.79045 2.79998 6.00481C2.79998 6.2264 2.87901 6.43445 3.02916 6.59662L7.79051 11.7391C8.11254 12.087 8.64878 12.087 8.97081 11.7391C9.27637 11.4091 9.27637 10.8856 8.97081 10.5555L4.74885 5.99557L8.97081 1.44455Z" fill="black" fill-opacity="0.5"/>
+                    </svg>
+                    <div>Practice on a demo account without registration.</div>
+                </div>
+            </div>
+
+            <i class="icon icon__chart">
+                <div class="main__capital-dot"></div>
+            </i>
+        </div>
+
+        <div class="main__capital-money">
+            <img src="{% static 'img/capital-money.png' %}" alt="capital-money" srcset="{% static 'img/capital-money@2x.png' %} 2x, {% static 'img/capital-money@3x.png' %} 3x" />
+        </div>
+
+        <div class="main__capital-items">
+            {% for step in steps %}
+            <div class="main__capital-item">
+                <div class="main__capital-item__icon">
+                    {{ step.icon_svg|safe }}
+                </div>
+                <div>{{ step.number }}. {{ step.text }}</div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</div>
+
+<div class="main__reviews">
+    <svg class="main__reviews-icon" xmlns="http://www.w3.org/2000/svg">
+        <symbol id="star" viewBox="0 0 22 20">
+            <path d="M10.1033 0.816987C10.4701 0.0737414 11.5299 0.0737401 11.8967 0.816986L14.294 5.67446C14.4397 5.9696 14.7213 6.17417 15.047 6.2215L20.4075 7.00043C21.2277 7.11961 21.5552 8.12759 20.9617 8.70612L17.0828 12.4871C16.8471 12.7169 16.7396 13.0479 16.7952 13.3723L17.7109 18.7111C17.851 19.528 16.9936 20.151 16.26 19.7653L11.4653 17.2446C11.174 17.0915 10.826 17.0915 10.5347 17.2446L5.74005 19.7653C5.00642 20.151 4.14899 19.528 4.2891 18.7111L5.20479 13.3723C5.26043 13.0479 5.15288 12.7169 4.91719 12.4871L1.03827 8.70612C0.444756 8.12759 0.772265 7.11961 1.59249 7.00043L6.95302 6.2215C7.27873 6.17417 7.5603 5.9696 7.70596 5.67446L10.1033 0.816987Z" fill="#0FAF59"/>
+        </symbol>
+        <symbol id="star-grey" viewBox="0 0 22 20">
+            <path d="M10.1033 0.816987C10.4701 0.0737414 11.5299 0.0737401 11.8967 0.816986L14.294 5.67446C14.4397 5.9696 14.7213 6.17417 15.047 6.2215L20.4075 7.00043C21.2277 7.11961 21.5552 8.12759 20.9617 8.70612L17.0828 12.4871C16.8471 12.7169 16.7396 13.0479 16.7952 13.3723L17.7109 18.7111C17.851 19.528 16.9936 20.151 16.26 19.7653L11.4653 17.2446C11.174 17.0915 10.826 17.0915 10.5347 17.2446L5.74005 19.7653C5.00642 20.151 4.14899 19.528 4.2891 18.7111L5.20479 13.3723C5.26043 13.0479 5.15288 12.7169 4.91719 12.4871L1.03827 8.70612C0.444756 8.12759 0.772265 7.11961 1.59249 7.00043L6.95302 6.2215C7.27873 6.17417 7.5603 5.9696 7.70596 5.67446L10.1033 0.816987Z" fill="white" fill-opacity="0.2"/>
+        </symbol>
+
+        <symbol id="arrow-right" viewBox="0 0 16 16">
+          <path d="M8.61 2.872L8.174 3.292a.67.67 0 0 0-.213.496c0 .188.076.38.213.512l2.807 2.717H2.063c-.402 0-.73.282-.73.669v.595c0 .386.328.74.73.74h8.95L8.174 11.733a.67.67 0 0 0-.213.487c0 .187.076.373.213.505l.437.418c.284.273.747.272 1.031-.002l4.812-4.63a.67.67 0 0 0 .213-.502v-.002a.67.67 0 0 0-.213-.502L9.642 2.872c-.284-.274-.747-.274-1.031 0z" fill="#026FD3"/>
+        </symbol>
+    </svg>
+
+    <div class="main__reviews-title">What people say about us</div>
+    <div class="main__reviews-subtitle">We asked our customers to rate Quotex on a five-point scale.</div>
+
+    <div class="main__reviews-items">
+        {% for review in reviews %}
+        <div class="main__reviews-item">
+            <div class="main__reviews-item__user">{{ review.user }}</div>
+            <div>
+                <span class="main__reviews-item__value">{{ review.date }}</span>
+            </div>
+            <div>
+                <span class="main__reviews-item__label">Earned:</span>
+                <span class="main__reviews-item__value">${{ review.earned }}</span>
+            </div>
+            <div class="main__reviews-item__rating">
+                {% for i in "12345"|make_list %}
+                    {% if forloop.counter <= review.rating %}
+                    <svg><use xlink:href="#star"/></svg>
+                    {% else %}
+                    <svg><use xlink:href="#star-grey"/></svg>
+                    {% endif %}
+                {% endfor %}
+            </div>
+
+            <span class="main__reviews-item__text">
+                {{ review.text }}            </span>
+
+            <a href="{{ review.url }}" class="main__reviews-item__button">
+                Read More                <svg><use href="#arrow-right"/></svg>
+            </a>
+        </div>
+        {% endfor %}
+    </div>
+
+    <a href="{% url 'reviews_list' %}" class="main__reviews-button">
+        View all reviews        <div class="main__reviews-button__arrow">
+            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
+              <path d="M6.45805 2.15395L6.13041 2.46911C6.0274 2.56806 5.97041 2.70034 5.97041 2.84115C5.97041 2.98211 6.0274 3.12635 6.13041 3.22531L8.23561 5.26297H1.54724C1.24561 5.26297 1 5.4748 1 5.76494V6.21089C1 6.50095 1.24561 6.76636 1.54724 6.76636H8.25943L6.13041 8.79996C6.0274 8.89907 5.97041 9.02376 5.97041 9.16472C5.97041 9.30552 6.0274 9.43412 6.13041 9.53316L6.45805 9.8466C6.6713 10.0517 7.01821 10.0508 7.23146 9.84574L10.8403 6.37305C10.9431 6.27418 11 6.14151 11 5.99953V5.99804C11 5.85716 10.9431 5.72481 10.8403 5.62593L7.23154 2.15395C7.01837 1.94868 6.6713 1.94868 6.45805 2.15395Z" fill="white"/>
+            </svg>
+        </div>
+    </a>
+
+</div>
+
+<div class="main__appendix">
+    <div class="main__appendix-mobile">
+        <img src="{% static 'img/appendix-mobile.png' %}" alt="appendix-mobile" srcset="{% static 'img/appendix-mobile@2x.png' %} 2x, {% static 'img/appendix-mobile@3x.png' %} 3x" />
+    </div>
+
+    <img class="main__appendix-bg" src="{% static 'img/appendix-bg.png' %}" alt="appendix-bg" />
+
+    <div class="main__appendix-block">
+        <h2 class="main__appendix-title">Mobile app is always at your fingertips</h2>
+        <p class="main__appendix-subtitle">Download our user-friendly trading app to your mobile device and start trading.</p>
+
+        <div class="main__appendix-buttons">
+            <a href="https://play.google.com/store/apps/details?id=io.quotex.x">
+                <i class="icon icon__appendix-playmarket"></i>
+            </a>
+
+            <a href="#" aria-label="PWA application">
+                <i class="icon icon__appendix-pwamarket"></i>
+            </a>
+        </div>
+    </div>
+</div>
+
+<div class="main__questions" dir="auto">
+    <p dir="auto" class="main__questions-title">Frequently asked questions</p>
+
+    <p dir="auto" class="main__questions-subtitle">See the the most common questions of new traders answered here.</p>
+
+    <div class="main__questions-items">
+        <ul>
+            {% for faq in faqs %}
+            <li class="main__questions__accordion-block ">
+                <input class="main__questions__accordion-checkbox" type="checkbox" id="faq-{{ forloop.counter }}"></input>
+                <label for="faq-{{ forloop.counter }}" class="main__questions__accordion-label">
+                    <div class="main__questions__accordion__question">{{ faq.question }}</div>
+
+                    <svg class="main__questions__accordion-label__plus" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                      <path fill-rule="evenodd" clip-rule="evenodd" d="M6.46154 0H9.53846V6.46154H16V9.53846H9.53846V16H6.46154V9.53846H0V6.46154H6.46154V0Z" fill="#026FD3"/>
+                    </svg>
+                    <svg class="main__questions__accordion-label__minus" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                      <path fill-rule="evenodd" clip-rule="evenodd" d="M16 6.46143V9.53835H0V6.46143H16Z" fill="#026FD3"/>
+                    </svg>
+                </label>
+                <div class="main__questions__accordion-text">
+                    {{ faq.answer }}                </div>
+            </li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <div class="main__questions__section" >
+        <div class="main__questions__section-text">
+            <div>Do you have other questions?</div>
+            <div>Go to all questions in the <a href="{% url 'faq' %}">FAQ section</a> or <a href="{% url 'contact' %}">contact us</a>.</div>
+        </div>
+
+        <img src="{% static 'img/about-us-questions.png' %}" alt="about-us-questions" srcset="{% static 'img/about-us-questions@2x.png' %} 2x, {% static 'img/about-us-questions@3x.png' %} 3x" />
+    </div>
+</div>
+{% endblock %}

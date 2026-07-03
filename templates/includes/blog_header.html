@@ -1,0 +1,61 @@
+{% load static %}
+<header class="py-[6px] md:py-3 xl:py-[14px] border-b-[1px] mb-3 md:mb-9 border-white border-opacity-10">
+    <div class="container px-3 md:px-5 flex justify-between items-center">
+        <a class="hidden md:inline-block" href="{% url 'blog_home' %}"><img src="{% static 'img/desktop-Logo.svg' %}" alt="Site logo"></a>
+        <a class="inline-block md:hidden" href="{% url 'blog_home' %}"><img src="{% static 'img/mobile-Logo.svg' %}" alt="Site logo"></a>
+        <ul class="hidden lg:grid gap-6 grid-cols-[repeat(4,_max-content)] auto-cols-max font-bold">
+            <li class="menu-item"><a href="https://qxbroker.com/en/sign-up/fast/" class="p-2.5 relative block after:hidden hover:after:block after:rounded-full after:bg-blue-hover after:w-full after:h-[4px] after:absolute after:bottom-0 after:left-0 transition duration-300 ease-in-out">Demo account</a></li>
+            <li class="menu-item"><a href="{% url 'about' %}" class="p-2.5 relative block after:hidden hover:after:block after:rounded-full after:bg-blue-hover after:w-full after:h-[4px] after:absolute after:bottom-0 after:left-0 transition duration-300 ease-in-out">About us</a></li>
+            <li class="menu-item"><a href="{% url 'faq' %}" class="p-2.5 relative block after:hidden hover:after:block after:rounded-full after:bg-blue-hover after:w-full after:h-[4px] after:absolute after:bottom-0 after:left-0 transition duration-300 ease-in-out">FAQ</a></li>
+            <li class="menu-item{% if request.path == '/' or request.path|slice:'5' == '/blog' %} active_menu{% endif %}"><a href="{% url 'blog_home' %}" class="p-2.5 relative block after:hidden hover:after:block after:rounded-full after:bg-blue-hover after:w-full after:h-[4px] after:absolute after:bottom-0 after:left-0 transition duration-300 ease-in-out">Blog</a></li>
+        </ul>
+        <div class="flex items-center gap-6">
+            <div class="flex gap-3">
+                <a href="https://broker-qx.pro/sign-up/?lid=710701" id="loginBtnHeader" class="btn btn-grey" target="_blank">Log in</a>
+                <a href="https://broker-qx.pro/sign-up/?lid=710701" id="signUpBtnHeader" class="btn btn-green" target="_blank">Sign up</a>
+            </div>
+            <span class="hidden lg:flex">
+                <div class="languages lg:relative group w-max"><button class="flex gap-2 peer"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <g clip-path="url(#clip0_4298_1321)">
+        <path d="M10 0.429688C4.72266 0.429688 0.429688 4.72266 0.429688 10C0.429688 15.2773 4.72266 19.5703 10 19.5703C15.2773 19.5703 19.5703 15.2773 19.5703 10C19.5703 4.72266 15.2773 0.429688 10 0.429688ZM17.9336 9.20312H14.0703C13.9883 6.64063 13.4961 4.13672 12.6172 2.46484C15.4922 3.46875 17.625 6.07031 17.9336 9.20312ZM10 17.9766C9.03906 17.9766 7.67188 15.207 7.51953 10.7969H12.4766C12.3281 15.2031 10.9609 17.9766 10 17.9766ZM7.51953 9.20312C7.66797 4.79688 9.03906 2.02344 10 2.02344C10.9609 2.02344 12.3281 4.79297 12.4805 9.20312H7.51953ZM7.38281 2.46484C6.50391 4.13672 6.01172 6.63672 5.92578 9.19922H2.06641C2.375 6.07031 4.50781 3.46875 7.38281 2.46484ZM2.06641 10.7969H5.92969C6.01562 13.3594 6.50781 15.8633 7.38672 17.5312C4.50781 16.5312 2.375 13.9297 2.06641 10.7969ZM12.6172 17.5352C13.4961 15.8633 13.9883 13.3633 14.0742 10.8008H17.9375C17.625 13.9297 15.4922 16.5312 12.6172 17.5352Z" fill="currentColor"/>
+    </g>
+    <defs>
+        <clipPath id="clip0_4298_1321">
+            <rect width="20" height="20" fill="white"/>
+        </clipPath>
+    </defs>
+</svg><p class="uppercase font-bold leading-[20px]">en</p></button><ul class="absolute z-[199] right-0 rtl:left-0 rtl:right-auto rounded-md overflow-hidden shadow-lg min-w-[200px] w-full lg:w-max opacity-0 invisible duration-100 p-[5px] bg-[#494f65] text-xs md:text-sm list-none grid grid-cols-2">	<li class="lang-item lang-item-13 lang-item-ru w-full block z-[200] lang-item-first"><a class="w-full block z-[201]" lang="ru-RU" hreflang="ru-RU" href="https://blog.qxbroker.com/category/insajty/">Русский</a></li>
+	<li class="lang-item lang-item-20 lang-item-es w-full block z-[200]"><a class="w-full block z-[201]" lang="es-ES" hreflang="es-ES" href="https://blog.qxbroker.com/category/insights-esp/">Español</a></li>
+	<li class="lang-item lang-item-35 lang-item-en w-full block z-[200] current-lang"><a class="w-full block z-[201]" lang="en-US" hreflang="en-US" href="https://blog.qxbroker.com/category/insights/">English</a></li>
+	<li class="lang-item lang-item-140 lang-item-pt w-full block z-[200]"><a class="w-full block z-[201]" lang="pt-BR" hreflang="pt-BR" href="https://blog.qxbroker.com/category/insights-pt/">Português</a></li>
+	<li class="lang-item lang-item-515 lang-item-ar w-full block z-[200]"><a class="w-full block z-[201]" lang="ar" hreflang="ar" href="https://blog.qxbroker.com/category/insights-ar/">العربية</a></li>
+	<li class="lang-item lang-item-710 lang-item-vi w-full block z-[200]"><a class="w-full block z-[201]" lang="vi" hreflang="vi" href="https://blog.qxbroker.com/category/insights-vt/">Tiếng Việt</a></li>
+	<li class="lang-item lang-item-739 lang-item-tr w-full block z-[200]"><a class="w-full block z-[201]" lang="tr-TR" hreflang="tr-TR" href="https://blog.qxbroker.com/category/gorusler/">Türkçe</a></li>
+	<li class="lang-item lang-item-917 lang-item-fr w-full block z-[200]"><a class="w-full block z-[201]" lang="fr-FR" hreflang="fr-FR" href="https://blog.qxbroker.com/category/insights-fr/">Français</a></li>
+	<li class="lang-item lang-item-1029 lang-item-bn w-full block z-[200]"><a class="w-full block z-[201]" lang="bn-BD" hreflang="bn-BD" href="https://blog.qxbroker.com/category/insights-bn/">বাংলা</a></li>
+	<li class="lang-item lang-item-1263 lang-item-id w-full block z-[200]"><a class="w-full block z-[201]" lang="id-ID" hreflang="id-ID" href="https://blog.qxbroker.com/category/wawasan/">Indonesian</a></li>
+	<li class="lang-item lang-item-1302 lang-item-hi w-full block z-[200]"><a class="w-full block z-[201]" lang="hi-IN" hreflang="hi-IN" href="https://blog.qxbroker.com/category/insights-hi/">हिन्दी</a></li>
+	<li class="lang-item lang-item-1307 lang-item-fl w-full block z-[200]"><a class="w-full block z-[201]" lang="ph" hreflang="ph" href="https://blog.qxbroker.com/category/insights-ph/">Filipino</a></li>
+	<li class="lang-item lang-item-1369 lang-item-th w-full block z-[200]"><a class="w-full block z-[201]" lang="th" hreflang="th" href="https://blog.qxbroker.com/category/insights-th/">ไทย</a></li>
+	<li class="lang-item lang-item-1560 lang-item-ua w-full block z-[200]"><a class="w-full block z-[201]" lang="uk" hreflang="uk" href="https://blog.qxbroker.com/category/insights-ua/">Українська</a></li>
+	<li class="lang-item lang-item-1577 lang-item-uz w-full block z-[200]"><a class="w-full block z-[201]" lang="uz-UZ" hreflang="uz-UZ" href="https://blog.qxbroker.com/category/insights-uz/">Oʻzbekcha</a></li>
+	<li class="lang-item lang-item-1594 lang-item-ms w-full block z-[200]"><a class="w-full block z-[201]" lang="ms-MY" hreflang="ms-MY" href="https://blog.qxbroker.com/category/wawasan-ms/">Malay</a></li>
+	<li class="lang-item lang-item-1643 lang-item-sw w-full block z-[200]"><a class="w-full block z-[201]" lang="sw" hreflang="sw" href="https://blog.qxbroker.com/category/maarifa/">Kiswahili</a></li>
+	<li class="lang-item lang-item-1669 lang-item-my w-full block z-[200]"><a class="w-full block z-[201]" lang="my-MM" hreflang="my-MM" href="https://blog.qxbroker.com/category/insights-my/">ဗမာစာ</a></li>
+	<li class="lang-item lang-item-1735 lang-item-ur w-full block z-[200]"><a class="w-full block z-[201]" lang="ur" hreflang="ur" href="https://blog.qxbroker.com/category/%d8%a8%d8%b5%db%8c%d8%b1%d8%aa%db%8c%da%ba/">اردو</a></li>
+	<li class="lang-item lang-item-1754 lang-item-fa w-full block z-[200]"><a class="w-full block z-[201]" lang="fa" hreflang="fa" href="https://blog.qxbroker.com/category/%d8%a8%db%8c%d9%86%d8%b4%d9%87%d8%a7/">فارسی</a></li>
+</ul></div>            </span>
+            <div id="mobileMenuBtn" class="mr-[6px] w-6 h-[14px] relative block lg:hidden">
+                <span class="absolute top-0 left-0 bg-white w-full h-[3px] rounded-[9px] ease-in-out duration-300"></span>
+                <span class="absolute bottom-[-1px] left-0 bg-white w-full h-[3px] rounded-[9px] ease-in-out duration-300"></span>
+            </div>
+        </div>
+    </div>
+    <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "u4zbih0rpl");
+    </script>
+</header>

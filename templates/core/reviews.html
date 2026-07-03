@@ -1,0 +1,48 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Reviews - Quotex{% endblock %}
+
+{% block body_class %}page-reviews{% endblock %}
+
+{% block content %}
+<div class="main__reviews" style="padding-top: 120px;">
+    <div class="main__reviews-title">Reviews</div>
+    <div class="main__reviews-subtitle">What our customers say about us</div>
+
+    <div class="main__reviews-items">
+        {% for review in reviews %}
+        <div class="main__reviews-item">
+            <div class="main__reviews-item__user">{{ review.user }}</div>
+            <div>
+                <span class="main__reviews-item__value">{{ review.date }}</span>
+            </div>
+            <div>
+                <span class="main__reviews-item__label">Earned:</span>
+                <span class="main__reviews-item__value">${{ review.earned }}</span>
+            </div>
+            <div class="main__reviews-item__rating">
+                {% for i in "12345"|make_list %}
+                    {% if forloop.counter <= review.rating %}
+                    <svg width="22" height="20"><use xlink:href="#star"/></svg>
+                    {% else %}
+                    <svg width="22" height="20"><use xlink:href="#star-grey"/></svg>
+                    {% endif %}
+                {% endfor %}
+            </div>
+
+            <span class="main__reviews-item__text">
+                {{ review.text }}
+            </span>
+
+            <a href="{{ review.url }}" class="main__reviews-item__button">
+                Read More
+                <svg width="16" height="16"><use href="#arrow-right"/></svg>
+            </a>
+        </div>
+        {% empty %}
+        <p>No reviews yet.</p>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}

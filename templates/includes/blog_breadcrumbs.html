@@ -1,0 +1,10 @@
+<div class="mb-4 pl-6 rtl:pl-0 rtl:pr-6 rtl:md:pr-0 md:px-0 flex flex-col gap-6">
+  <div class="text-max-small text-grey flex text-nowrap overflow-x-auto pb-2 items-center gap-y-2">
+    <a href="{% url 'blog_home' %}" class="hover:text-white">Quotex blog</a>
+    {% if category %}<span class="mx-2">/</span><span class="capitalize">{{ category }}</span>{% endif %}
+    {% if query %}<span class="mx-2">/</span><span>Search: {{ query }}</span>{% endif %}
+  </div>
+  <div class="gap-6 flex flex-col lg:flex-row lg:justify-between lg:items-center pr-6 rtl:pr-0 rtl:pl-6 rtl:md:pl-0 md:pr-0">
+    <h1 class="font-bold text-[24px] leading-[30px] lg:text-[34px] lg:leading-[42px] mb-3">{{ page_title|default:"All articles" }}</h1>
+  </div>
+</div>

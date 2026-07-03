@@ -1,0 +1,32 @@
+{% load static %}<!DOCTYPE html>
+<html lang="en" >
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="theme-color" content="#1C1F2D">
+    <meta name="color-scheme" content="dark">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    {% block meta_tags %}{% endblock %}
+    {% block seo %}{% endblock %}
+    {% block styles %}
+    <link rel="stylesheet" href="{% static 'css/main.css' %}">
+    {% endblock %}
+    {% block extra_head %}{% endblock %}
+</head>
+<body class="{% block body_class %}page-index{% endblock %}">
+<bdi>
+{% include 'includes/offline_overlay.html' %}
+{% include 'includes/header.html' %}
+{% block hero %}{% endblock %}
+<div class="main">
+{% block content %}{% endblock %}
+</div>
+{% include 'includes/footer.html' %}
+{% include 'includes/account_modal.html' %}
+{% include 'includes/scripts.html' %}
+{% block extra_scripts %}{% endblock %}
+</bdi>
+</body>
+</html>

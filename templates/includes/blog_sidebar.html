@@ -1,0 +1,25 @@
+{% load static %}
+<aside class="md:sticky h-max md:top-[30px] mb-[27px] md:mb-[37px] lg:mb-[116px] relative md:after:hidden after:absolute after:block after:h-full after:w-[60px] after:bg-blur-bg after:top-0
+after:right-0 rtl:after:right-auto rtl:after:left-0 rtl:after:rotate-180">
+  <div class="h2 pl-3 rtl:pl-0 rtl:pr-3 md:pl-0 mb-[4px] md:mb-6">Topics</div>
+  <ul class="flex md:grid md:grid-cols-1 gap-2 overflow-scroll md:overflow-auto px-3 md:px-0 pb-2.5 md:pb-0">
+    <li class="flex items-center last:mr-[40px] rtl:last:mr-0 rtl:last:ml-[40px] rtl:last:md:ml-0">
+      <a href="{% url 'blog_home' %}" class="text-[14px] leading-[18px] md:text-[16px] md:leading-5 p-2 md:p-3 flex items-center flex-nowrap whitespace-nowrap gap-2 md:gap-3 rounded-[8px] w-full hover:bg-sidebar-hover transition duration-300 ease-in-out{% if request.path == '/blog/' or request.path == '/blog' %} sidebar-menu-active{% endif %}">Interesting</a>
+    </li>
+    {% for category in blog_categories %}
+    <li class="flex items-center last:mr-[40px] rtl:last:mr-0 rtl:last:ml-[40px] rtl:last:md:ml-0">
+      <a href="{% url 'blog_category' category.slug %}" class="text-[14px] leading-[18px] md:text-[16px] md:leading-5 p-2 md:p-3 flex items-center flex-nowrap whitespace-nowrap gap-2 md:gap-3 rounded-[8px] w-full hover:bg-sidebar-hover transition duration-300 ease-in-out{% if category.slug in request.path %} sidebar-menu-active{% endif %}">{{ category.name }}</a>
+    </li>
+    {% endfor %}
+    <li class="flex items-center last:mr-[40px] rtl:last:mr-0 rtl:last:ml-[40px] rtl:last:md:ml-0">
+      <a href="{% url 'blog_all_articles' %}" class="text-[14px] leading-[18px] md:text-[16px] md:leading-5 p-2 md:p-3 flex items-center flex-nowrap whitespace-nowrap gap-2 md:gap-3 rounded-[8px] w-full hover:bg-sidebar-hover transition duration-300 ease-in-out{% if request.path == '/blog/all-articles/' %} sidebar-menu-active{% endif %}">All articles</a>
+    </li>
+  </ul>
+  <div class="mt-6 py-6 px-3 hidden md:flex flex-col bg-secondary-dark rounded-[16px]">
+    <img src="{% static 'img/sidebar-img-min.webp' %}" class="mb-6 w-[97px] h-[70] mx-auto object-contain" alt="Sidebar image">
+    <div class="mb-6 text-small leading-[171%] text-center">
+      Trade on demo — no registration is required! Or register a personal account to access additional features.    </div>
+    <a href="https://broker-qx.pro/sign-up/?lid=710701" class="mb-3 w-full btn btn-grey" target="_blank">Try demo</a>
+    <a href="https://broker-qx.pro/sign-up/?lid=710701" class="w-full btn btn-green !px-3" target="_blank">Register an account</a>
+  </div>
+</aside>

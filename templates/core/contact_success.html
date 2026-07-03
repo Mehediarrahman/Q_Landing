@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block body_class %}{% endblock %}
+
+{% block content %}
+<div class="contact__success-container" dir="auto">
+    <h1 class="contact__success-title">Thank you!</h1>
+    <p class="contact__success-text">Your message has been sent successfully. We will contact you shortly.</p>
+    <a href="{% url 'home' %}" class="contact__success-button">Back to home</a>
+</div>
+{% endblock %}
