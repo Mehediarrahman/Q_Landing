@@ -1,4 +1,5 @@
 from django.contrib import admin
+from unfold.admin import ModelAdmin
 from core.models import (
     SiteSettings, SocialLink, Language, NavItem, SEO,
     Feature, Step, Review, FAQCategory, FAQ,
@@ -7,7 +8,7 @@ from core.models import (
 
 
 @admin.register(SiteSettings)
-class SiteSettingsAdmin(admin.ModelAdmin):
+class SiteSettingsAdmin(ModelAdmin):
     fieldsets = [
         ('Branding', {'fields': ['site_name', 'site_description', 'logo', 'favicon', 'og_image']}),
         ('Content', {'fields': ['address', 'email', 'phone', 'copyright_text']}),
@@ -17,64 +18,64 @@ class SiteSettingsAdmin(admin.ModelAdmin):
 
 
 @admin.register(SocialLink)
-class SocialLinkAdmin(admin.ModelAdmin):
+class SocialLinkAdmin(ModelAdmin):
     list_display = ['platform', 'url', 'order', 'is_active']
     search_fields = ['platform', 'url']
 
 
 @admin.register(Language)
-class LanguageAdmin(admin.ModelAdmin):
+class LanguageAdmin(ModelAdmin):
     list_display = ['code', 'name', 'is_active', 'order']
 
 
 @admin.register(NavItem)
-class NavItemAdmin(admin.ModelAdmin):
+class NavItemAdmin(ModelAdmin):
     list_display = ['label', 'url', 'parent', 'order', 'is_active']
     list_filter = ['is_active']
 
 
 @admin.register(SEO)
-class SEOAdmin(admin.ModelAdmin):
+class SEOAdmin(ModelAdmin):
     list_display = ['page', 'meta_title', 'noindex']
     search_fields = ['page', 'meta_title']
 
 
 @admin.register(Feature)
-class FeatureAdmin(admin.ModelAdmin):
+class FeatureAdmin(ModelAdmin):
     list_display = ['title', 'order', 'is_active']
     list_filter = ['is_active']
 
 
 @admin.register(Step)
-class StepAdmin(admin.ModelAdmin):
+class StepAdmin(ModelAdmin):
     list_display = ['number', 'title', 'order']
 
 
 @admin.register(Review)
-class ReviewAdmin(admin.ModelAdmin):
+class ReviewAdmin(ModelAdmin):
     list_display = ['user_name', 'rating', 'earned_amount', 'date', 'is_featured']
     list_filter = ['rating', 'is_featured', 'is_active']
 
 
 @admin.register(FAQCategory)
-class FAQCategoryAdmin(admin.ModelAdmin):
+class FAQCategoryAdmin(ModelAdmin):
     list_display = ['name', 'order']
     prepopulated_fields = {'slug': ('name',)}
 
 
 @admin.register(FAQ)
-class FAQAdmin(admin.ModelAdmin):
+class FAQAdmin(ModelAdmin):
     list_display = ['question', 'category', 'order', 'is_active']
     list_filter = ['category', 'is_active']
 
 
 @admin.register(ContactMessage)
-class ContactMessageAdmin(admin.ModelAdmin):
+class ContactMessageAdmin(ModelAdmin):
     list_display = ['name', 'email', 'subject', 'is_read', 'created_at']
     list_filter = ['is_read']
     readonly_fields = ['name', 'email', 'subject', 'message', 'created_at']
 
 
 @admin.register(AboutSection)
-class AboutSectionAdmin(admin.ModelAdmin):
+class AboutSectionAdmin(ModelAdmin):
     list_display = ['section_key', 'title', 'order']
