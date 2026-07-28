@@ -8010,12 +8010,13 @@ button {
     transform-origin: center center
 }
 
-.quotex-logo {
-    background-image: url("../img/logo.png");
+
+.quotex-logo{
+    background-image: url("../img/quotex_logo.svg");
     background-position: 0 0;
     background-repeat: no-repeat;
     background-size: contain;
-    display: block;
+    display: flex;
     height: 30px;
     width: 150px
 }
