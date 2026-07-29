@@ -1,0 +1,18 @@
+<svg width="566" height="153" viewBox="0 0 566 153" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Horizontal Dashed Baseline -->
+  <line x1="0" y1="95" x2="566" y2="95" stroke="#D1D5DB" stroke-width="1.5" stroke-dasharray="4 4"/>
+  
+  <!-- Blue Trading Chart Line -->
+  <path d="M0 150 L15 135 L30 145 L45 125 L60 115 L75 105 L90 120 L105 140 L120 110 L135 120 L150 135 L165 145 L180 130 L195 120 L210 110 L225 125 L240 105 L255 105 L270 80 L285 70 L300 70 L315 25 L330 95 L345 75 L360 50 L375 95 L420 95" stroke="#026FD3" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Green Dotted Upward Prediction -->
+  <line x1="420" y1="95" x2="470" y2="45" stroke="#0FAF59" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="3 3"/>
+  
+  <!-- Red Dotted Downward Prediction -->
+  <line x1="420" y1="95" x2="470" y2="145" stroke="#FF5252" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="3 3"/>
+  
+  <!-- Current Price Pulsating Point -->
+  <circle cx="420" cy="95" r="12" fill="#026FD3" fill-opacity="0.18"/>
+  <circle cx="420" cy="95" r="7" fill="#026FD3" fill-opacity="0.35"/>
+  <circle cx="420" cy="95" r="3.5" fill="#000000"/>
+</svg>

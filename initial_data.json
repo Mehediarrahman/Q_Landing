@@ -1,0 +1,208 @@
+[
+{
+  "model": "core.feature",
+  "pk": 1,
+  "fields": {
+    "icon_class": "icon__features-user-friendly-interface",
+    "title": "User-friendly interface",
+    "description": "You have access to all the trading instruments you need, and their speed is impressive.",
+    "button_text": "Sign up",
+    "button_url": "#",
+    "order": 0,
+    "is_active": true
+  }
+},
+{
+  "model": "core.feature",
+  "pk": 2,
+  "fields": {
+    "icon_class": "icon icon__features-integrated-signals",
+    "title": "Integrated signals",
+    "description": "Signals with 87% accuracy rate will help you to build a profitable strategy.",
+    "button_text": "Try it",
+    "button_url": "#",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "core.feature",
+  "pk": 3,
+  "fields": {
+    "icon_class": "icon icon__features-trading-indicators",
+    "title": "Trading indicators",
+    "description": "We have collected the most useful trading indicators for you. Test them on a demo account to see which ones best suit your trading style.",
+    "button_text": "Explore",
+    "button_url": "#",
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "core.feature",
+  "pk": 4,
+  "fields": {
+    "icon_class": "icon icon__features-support",
+    "title": "Support 24/7",
+    "description": "Our highly trained support staff is ready to assist you at any time.",
+    "button_text": "Submit a request",
+    "button_url": "#",
+    "order": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "core.feature",
+  "pk": 5,
+  "fields": {
+    "icon_class": "icon icon__features-deposits-withdrawals",
+    "title": "Deposits and withdrawals",
+    "description": "Various deposit options and fast withdrawal of funds. The minimum deposit is only 10 USD.",
+    "button_text": "Start trading",
+    "button_url": "#",
+    "order": 5,
+    "is_active": true
+  }
+},
+{
+  "model": "core.feature",
+  "pk": 6,
+  "fields": {
+    "icon_class": "icon icon__features-bonus-programs",
+    "title": "Bonus programs",
+    "description": "Participate in tournaments and giveaways for traders to get bonuses.",
+    "button_text": "Get a bonus",
+    "button_url": "#",
+    "order": 4,
+    "is_active": true
+  }
+},
+{
+  "model": "core.step",
+  "pk": 5,
+  "fields": {
+    "number": 1,
+    "title": "Select an asset",
+    "description": "Choose a trading asset like currency pairs, stocks, or commodities.",
+    "icon_svg": "<svg width=\"28\" height=\"28\" viewBox=\"0 0 28 28\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M7 6L14 17.5L11 13.5L6.5 14L7 6Z\" fill=\"white\" stroke=\"white\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/>\n  <circle cx=\"18\" cy=\"18\" r=\"5.5\" stroke=\"white\" stroke-width=\"2\"/>\n  <path d=\"M18 15V21M15 18H21\" stroke=\"white\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n</svg>",
+    "order": 1
+  }
+},
+{
+  "model": "core.step",
+  "pk": 6,
+  "fields": {
+    "number": 2,
+    "title": "Monitor the chart",
+    "description": "Follow real-time quotes and price movement on the chart.",
+    "icon_svg": "<svg width=\"28\" height=\"28\" viewBox=\"0 0 28 28\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"4\" y=\"4\" width=\"20\" height=\"20\" rx=\"4\" stroke=\"white\" stroke-width=\"2\"/>\n  <path d=\"M7 14H10L12.5 9L15.5 18L18 13H21\" stroke=\"white\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>",
+    "order": 2
+  }
+},
+{
+  "model": "core.step",
+  "pk": 7,
+  "fields": {
+    "number": 3,
+    "title": "Place a trade",
+    "description": "Set the trade direction (Up/Down) and confirm your order.",
+    "icon_svg": "<svg width=\"28\" height=\"28\" viewBox=\"0 0 28 28\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M14 6.5C11 4.5 7.5 5.5 6 8.5C4.5 11.5 6 15 9.5 17.5L14 21.5L18.5 17.5C22 15 23.5 11.5 22 8.5C20.5 5.5 17 4.5 14 6.5Z\" stroke=\"white\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n  <path d=\"M10 12C11.5 13.5 13.5 14 15 13C16.5 12 16.5 10.5 14.5 9.5\" stroke=\"white\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n</svg>",
+    "order": 3
+  }
+},
+{
+  "model": "core.step",
+  "pk": 8,
+  "fields": {
+    "number": 4,
+    "title": "Get the result",
+    "description": "Receive your payouts directly upon trade expiration.",
+    "icon_svg": "<svg width=\"28\" height=\"28\" viewBox=\"0 0 28 28\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect x=\"4\" y=\"5\" width=\"13\" height=\"9\" rx=\"2\" stroke=\"white\" stroke-width=\"2\"/>\n  <circle cx=\"10.5\" cy=\"9.5\" r=\"1.5\" fill=\"white\"/>\n  <ellipse cx=\"19\" cy=\"14\" rx=\"4\" ry=\"1.5\" stroke=\"white\" stroke-width=\"2\"/>\n  <path d=\"M15 14V20.5C15 21.3 16.8 22 19 22C21.2 22 23 21.3 23 20.5V14\" stroke=\"white\" stroke-width=\"2\"/>\n  <path d=\"M15 17.25C15 18.05 16.8 18.75 19 18.75C21.2 18.75 23 18.05 23 17.25\" stroke=\"white\" stroke-width=\"2\"/>\n</svg>",
+    "order": 4
+  }
+},
+{
+  "model": "core.review",
+  "pk": 1,
+  "fields": {
+    "user_name": "Rahima",
+    "date": "2025-01-29",
+    "earned_amount": "8400",
+    "rating": 5,
+    "text": "As a beginner, I really appreciated the demo account. It let me experiment with different indicators and strategies without the fear of...",
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-07-29T08:13:03.441Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 2,
+  "fields": {
+    "user_name": "Terwase",
+    "date": "2024-12-03",
+    "earned_amount": "913",
+    "rating": 5,
+    "text": "The interface is easy and simple to understand and use. The proximity ratio for placing an up or down trade/buy or sell ratio is 1:1. The app works....",
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-07-29T08:14:29.538Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 3,
+  "fields": {
+    "user_name": "Abhi",
+    "date": "2024-11-28",
+    "earned_amount": "1041",
+    "rating": 5,
+    "text": "Quotex is a great trading platform. Previously, I tried some trading apps, but now that I have found Quotex, I am sticking to it. Moreover, their....",
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-07-29T08:15:12.560Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 4,
+  "fields": {
+    "user_name": "Sonal",
+    "date": "2024-11-25",
+    "earned_amount": "398",
+    "rating": 5,
+    "text": "I've had nothing but positive experiences with Quotex over the years that I've been using it. The platform's intuitive and user-friendly design",
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-07-29T08:15:43.754Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 5,
+  "fields": {
+    "user_name": "Md Imran",
+    "date": "2024-11-24",
+    "earned_amount": "217",
+    "rating": 5,
+    "text": "In binary trading, Quotex is very good for me! The broker's deposit and withdrawal system is very good. Best regards, Quotex broker from me. 💜",
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-07-29T08:16:31.777Z"
+  }
+},
+{
+  "model": "core.review",
+  "pk": 6,
+  "fields": {
+    "user_name": "Shree Ganesh",
+    "date": "2024-11-01",
+    "earned_amount": "379",
+    "rating": 5,
+    "text": "I've been using Quotex for some time now, and the experience has been excellent. The platform is straightforward to navigate, with a clean and",
+    "is_featured": true,
+    "is_active": true,
+    "created_at": "2026-07-29T08:18:07.634Z"
+  }
+}
+]

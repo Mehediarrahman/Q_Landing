@@ -6624,28 +6624,41 @@ hr {
     width: 58px
 }
 
+.icon[class*="icon__appendix-"] {
+    display: inline-block;
+    height: 48px;
+    width: 160px;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
 .icon__appendix-playmarket {
     background-image: url(../img/icons/appendix-playmarket.svg);
-    height: 63px;
-    width: 212px
+    height: 48px;
+    width: 160px;
 }
 
 .icon__appendix-appstore {
     background-image: url(../img/icons/appendix-appstore.svg);
-    height: 63px;
-    width: 188px
+    height: 48px;
+    width: 160px;
 }
 
 .icon__appendix-pwamarket {
     background-image: url(../img/icons/appendix-pwamarket.svg);
-    height: 63px;
-    width: 214px
+    height: 48px;
+    width: 160px;
 }
 
 .icon__chart {
     background-image: url(../img/icons/chart.svg);
     height: 153px;
     width: 566px
+}
+
+.icon[class*="icon__features-"] {
+    height: 48px;
+    width: 48px;
 }
 
 .icon__features-user-friendly-interface {
@@ -6683,6 +6696,22 @@ hr {
     height: 48px;
     width: 48px
 }
+
+.icon-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    font-size: 20px;
+}
+.icon-badge.purple { background-color: #B662FF; color: #521596; }
+.icon-badge.red { background-color: #FF6B5D; color: #7A160D; }
+.icon-badge.blue { background-color: #2196F3; color: #0A467D; }
+.icon-badge.yellow { background-color: #FFB800; color: #5E4000; }
+.icon-badge.green { background-color: #00E676; color: #004D25; }
+.icon-badge.teal { background-color: #00D2B4; color: #004D42; }
 
 .icon__features-demo {
     background-image: url(../img/icons/features-demo.svg);
@@ -14112,6 +14141,19 @@ button[aria-label][data-balloon-pos] {
         width: 100%
     }
 }
+
+.icon.icon__chart {
+    display: block;
+    height: 153px;
+    width: 566px;
+    max-width: 100%;
+}
+
+.icon.icon__features-user-friendly-interface {
+  height: 48px;
+  width: 48px;
+}
+
 
 .main__capital-dot {
     background-color: #000;
