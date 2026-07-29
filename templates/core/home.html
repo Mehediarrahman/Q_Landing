@@ -197,27 +197,113 @@
 
     <p dir="auto" class="main__questions-subtitle">See the the most common questions of new traders answered here.</p>
 
-    <div class="main__questions-items">
-        <ul>
-            {% for faq in faqs %}
-            <li class="main__questions__accordion-block ">
-                <input class="main__questions__accordion-checkbox" type="checkbox" id="faq-{{ forloop.counter }}"></input>
-                <label for="faq-{{ forloop.counter }}" class="main__questions__accordion-label">
-                    <div class="main__questions__accordion__question">{{ faq.question }}</div>
+    
 
-                    <svg class="main__questions__accordion-label__plus" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
-                      <path fill-rule="evenodd" clip-rule="evenodd" d="M6.46154 0H9.53846V6.46154H16V9.53846H9.53846V16H6.46154V9.53846H0V6.46154H6.46154V0Z" fill="#026FD3"/>
-                    </svg>
-                    <svg class="main__questions__accordion-label__minus" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
-                      <path fill-rule="evenodd" clip-rule="evenodd" d="M16 6.46143V9.53835H0V6.46143H16Z" fill="#026FD3"/>
-                    </svg>
-                </label>
-                <div class="main__questions__accordion-text">
-                    {{ faq.answer }}                </div>
-            </li>
-            {% endfor %}
-        </ul>
-    </div>
+        <div class="main__questions-items">
+            <ul>
+                <li class="main__questions__accordion-block ">
+                    <input class="main__questions__accordion-checkbox" type="checkbox" id="faq-1">
+                    <label for="faq-1" class="main__questions__accordion-label">
+                        <div class="main__questions__accordion__question">How do I learn how to trade?</div>
+
+                        <svg class="main__questions__accordion-label__plus" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M6.46154 0H9.53846V6.46154H16V9.53846H9.53846V16H6.46154V9.53846H0V6.46154H6.46154V0Z" fill="#026FD3"></path>
+                        </svg>
+                        <svg class="main__questions__accordion-label__minus" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M16 6.46143V9.53835H0V6.46143H16Z" fill="#026FD3"></path>
+                        </svg>
+                    </label>
+                    <div class="main__questions__accordion-text">
+                        Sign up and start practicing on a free demo account. It is just like real trading, except virtual funds are used.                    </div>
+                </li>
+
+                <li class="main__questions__accordion-block ">
+                    <input class="main__questions__accordion-checkbox" type="checkbox" id="faq-2">
+                    <label for="faq-2" class="main__questions__accordion-label">
+                        <div class="main__questions__accordion__question">How long does it take to withdraw funds?</div>
+
+                        <svg class="main__questions__accordion-label__plus" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M6.46154 0H9.53846V6.46154H16V9.53846H9.53846V16H6.46154V9.53846H0V6.46154H6.46154V0Z" fill="#026FD3"></path>
+                        </svg>
+                        <svg class="main__questions__accordion-label__minus" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M16 6.46143V9.53835H0V6.46143H16Z" fill="#026FD3"></path>
+                        </svg>
+                    </label>
+                    <div class="main__questions__accordion-text">
+                        Generally, a withdrawal procedure may take from 1 to 5 days, starting from the date you place a request. The actual time will depend on the current volume of withdrawals that are being processed at the same time. We do our best to withdraw your funds as soon as it is possible.                    </div>
+                </li>
+
+                <li class="main__questions__accordion-block ">
+                    <input class="main__questions__accordion-checkbox" type="checkbox" id="faq-4">
+                    <label for="faq-4" class="main__questions__accordion-label">
+                        <div class="main__questions__accordion__question">What is trading platform and what it is for?</div>
+
+                        <svg class="main__questions__accordion-label__plus" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M6.46154 0H9.53846V6.46154H16V9.53846H9.53846V16H6.46154V9.53846H0V6.46154H6.46154V0Z" fill="#026FD3"></path>
+                        </svg>
+                        <svg class="main__questions__accordion-label__minus" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M16 6.46143V9.53835H0V6.46143H16Z" fill="#026FD3"></path>
+                        </svg>
+                    </label>
+                    <div class="main__questions__accordion-text">
+                        A trading platform is a software solution that allows you to perform trading operations using various financial instruments. You will also have access to the essential data such as asset quotes, real-time market positions, revenue percentage etc.                    </div>
+                </li>
+
+                <li class="main__questions__accordion-block ">
+                    <input class="main__questions__accordion-checkbox" type="checkbox" id="faq-3">
+                    <label for="faq-3" class="main__questions__accordion-label">
+                        <div class="main__questions__accordion__question">Can I trade using a phone / mobile device?</div>
+
+                        <svg class="main__questions__accordion-label__plus" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M6.46154 0H9.53846V6.46154H16V9.53846H9.53846V16H6.46154V9.53846H0V6.46154H6.46154V0Z" fill="#026FD3"></path>
+                        </svg>
+                        <svg class="main__questions__accordion-label__minus" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M16 6.46143V9.53835H0V6.46143H16Z" fill="#026FD3"></path>
+                        </svg>
+                    </label>
+                    <div class="main__questions__accordion-text">
+                        Yes, the platform is optimized to run on almost any modern computer or mobile device. You can use either the browser version, or the Android app.                    </div>
+                </li>
+
+                <li class="main__questions__accordion-block ">
+                    <input class="main__questions__accordion-checkbox" type="checkbox" id="faq-5">
+                    <label for="faq-5" class="main__questions__accordion-label">
+                        <div class="main__questions__accordion__question">What is the minimum deposit amount?</div>
+
+                        <svg class="main__questions__accordion-label__plus" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M6.46154 0H9.53846V6.46154H16V9.53846H9.53846V16H6.46154V9.53846H0V6.46154H6.46154V0Z" fill="#026FD3"></path>
+                        </svg>
+                        <svg class="main__questions__accordion-label__minus" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M16 6.46143V9.53835H0V6.46143H16Z" fill="#026FD3"></path>
+                        </svg>
+                    </label>
+                    <div class="main__questions__accordion-text">
+                        The main advantage is that you don’t have to invest large amounts to trade on the platform. You can simply start with a deposit of 10 US dollars.                    </div>
+                </li>
+
+                <li class="main__questions__accordion-block ">
+                    <input class="main__questions__accordion-checkbox" type="checkbox" id="faq-6">
+                    <label for="faq-6" class="main__questions__accordion-label">
+                        <div class="main__questions__accordion__question">Are there any deposit or withdrawal fees?</div>
+
+                        <svg class="main__questions__accordion-label__plus" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M6.46154 0H9.53846V6.46154H16V9.53846H9.53846V16H6.46154V9.53846H0V6.46154H6.46154V0Z" fill="#026FD3"></path>
+                        </svg>
+
+                        <svg class="main__questions__accordion-label__minus" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M16 6.46143V9.53835H0V6.46143H16Z" fill="#026FD3"></path>
+                        </svg>
+                    </label>
+                    <div class="main__questions__accordion-text">
+                        <div>No, the broker does not charge any deposit/withdrawal fees.</div>
+                        <br>
+                        <div>However, you should be aware that such fees may be imposed by the third-party payment providers that you may be using. They may also apply their own currency conversion rate.</div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+
+        <div class="main__questions__section">
 
     <div class="main__questions__section" >
         <div class="main__questions__section-text">

@@ -13,7 +13,10 @@
     {% for category in faq_categories %}
     <div class="questions__container" id="{% if category.slug %}{{ category.slug }}{% endif %}" dir="auto">
         <h2 class="questions-subtitle">
-            {{ category.icon_svg|safe }}
+            <svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="{{ category.icon_svg }}" fill="#026FD3" ></path>
+  
+             </svg>
             {{ category.name }}    </h2>
 
         <div>

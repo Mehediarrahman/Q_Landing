@@ -8052,7 +8052,7 @@ button {
 
 @media(max-width:765px) {
     .quotex-logo {
-        background-image: url("../img/quotex_logo-white.svg");
+        background-image: url("../img/quotex_logo.svg");
         width: 40px
     }
 }
@@ -14336,11 +14336,13 @@ button[aria-label][data-balloon-pos] {
     }
 }
 
-@media(max-width:680px) {
-    .main__capital-items {
-        gap: 12px;
-        grid-template-columns: 1fr
-    }
+@media (max-width: 680px) {
+  .main__capital-item {
+    font-size: 14px;
+    gap: 12px;
+    line-height: 18px;
+    padding: 12px;
+  }
 }
 
 .main__capital-item {

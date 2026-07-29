@@ -71,25 +71,33 @@
             </nav>
         </div>
 
-        <div>
+       <div>
             <div class="footer__social-title">Download the app</div>
 
-            <a class="footer__playmarket" href="https://play.google.com/store/apps/details?id=io.quotex.x">
-                <img src="{% static 'img/playmarket.svg' %}" alt="playmarket"/>
+            <a class="footer__playmarket" href="#/store/apps/details?id=io.quotex.x">
+                <img src="https://qxbroker.com/site/img/playmarket.svg" alt="playmarket">
             </a>
 
-            <a class="footer__pwamarket" href="#">
-                <img src="{% static 'img/pwamarket.svg' %}" alt="pwa"/>
+            <a class="footer__pwamarket" href="#/en/pwa/">
+                <img src="https://qxbroker.com/site/img/pwamarket.svg" alt="pwa">
             </a>
 
             <div class="footer__social-title">Follow us on social media</div>
 
-            {% for social in social_links %}
-            <a class="footer__social-item" href="{{ social.url }}" target="_blank">
-                <i class="icon icon__{{ social.icon }}"></i>
-                <div>{{ social.label }}</div>
+            <a class="footer__social-item" href="https://www.facebook.com/#/" target="_blank">
+                <i class="fab fa-facebook-f" style="margin-right: 24px; font-size: 16px;"></i>
+                <div>32K+</div>
             </a>
-            {% endfor %}
+
+            <a class="footer__social-item" href="https://www.instagram.com/#/" target="_blank">
+                <i class="fab fa-instagram" style="margin-right: 24px; font-size: 16px;"></i>
+                <div>110K+</div>
+            </a>
+
+            <a class="footer__social-item" href="https://t.me/#" target="_blank">
+                <i class="fab fa-telegram-plane" style="margin-right: 24px; font-size: 16px;"></i>
+                <div>390K+</div>
+            </a>
         </div>
     </div>
 
